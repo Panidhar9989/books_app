@@ -1,0 +1,84 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "publishedDate": "1997-04-01",
+      "price": 349,
+      "description": "A bestselling personal finance classic that teaches how to build wealth through assets, financial literacy, and smart investing."
+    },
+    {
+      "id": "2",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "publishedDate": "2018-10-16",
+      "price": 420,
+      "description": "A powerful guide on how tiny, consistent habits can create remarkable long-term results."
+    },
+    {
+      "id": "3",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "publishedDate": "1988-04-15",
+      "price": 299,
+      "description": "A philosophical novel following Santiago on a journey of self-discovery, destiny, and purpose."
+    },
+    {
+      "id": "4",
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "publishedDate": "1937-03-01",
+      "price": 250,
+      "description": "A foundational book on the psychology of success, wealth creation, and personal achievement."
+    },
+    {
+      "id": "5",
+      "title": "The Power of Your Subconscious Mind",
+      "author": "Joseph Murphy",
+      "publishedDate": "1963-01-01",
+      "price": 280,
+      "description": "A classic guide that explains how to use the subconscious mind to improve life, health, and success."
+    },
+    {
+      "id": "6",
+      "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
+      "author": "Héctor García and Francesc Miralles",
+      "publishedDate": "2016-08-29",
+      "price": 399,
+      "description": "A beautiful book exploring the Japanese concept of Ikigai — the reason for living."
+    },
+    {
+      "id": "7",
+      "title": "The 7 Habits of Highly Effective People",
+      "author": "Stephen R. Covey",
+      "publishedDate": "1989-08-15",
+      "price": 450,
+      "description": "A timeless guide offering principles for personal and professional effectiveness."
+    },
+    {
+      "id": "8",
+      "title": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "publishedDate": "1936-10-01",
+      "price": 260,
+      "description": "A classic self-help book teaching communication, persuasion, and relationship-building skills."
+    },
+    {
+      "id": "9",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "publishedDate": "2020-09-08",
+      "price": 380,
+      "description": "A book explaining how emotions, behavior, and mindset influence financial success more than logic."
+    },
+    {
+      "id": "10",
+      "title": "The Subtle Art of Not Giving a F*ck",
+      "author": "Mark Manson",
+      "publishedDate": "2016-09-13",
+      "price": 399,
+      "description": "A refreshing guide that challenges conventional positivity and teaches how to focus on what truly matters."
+    }
+  ]
+}

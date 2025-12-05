@@ -1,0 +1,13 @@
+
+<li class="list-group-item p-3 d-flex justify-content-between align-items-center border-0 border-bottom">
+  <div>
+    <h5 class="fw-semibold">{{ book.title }}</h5>
+    <small class="text-secondary">by {{ book.author }}</small>
+  </div>
+
+  <button 
+    class="btn btn-outline-info rounded-pill px-4"
+    (click)="openDetails()">
+    View ➜
+  </button>
+</li>
